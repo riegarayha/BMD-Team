@@ -1,0 +1,129 @@
+.kop-wrapper{
+    width:100%;
+    margin-bottom:20px;
+}
+
+.kop-surat{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:8px;
+}
+
+.logo-kop{
+    width:88px;
+    height:auto;
+}
+
+.kop-text{
+    flex:1;
+    text-align:center;
+    color:#000;
+}
+
+.kop-text h4{
+    margin:0;
+    font-size:20px;
+    font-weight:500;
+}
+
+.kop-text h2{
+    margin:6px 0;
+    font-size:30px;
+    font-weight:800;
+    font-family:"Times New Roman", serif;
+}
+
+.kop-text p{
+    margin:0;
+    font-size:15px;
+    font-family:"Times New Roman", serif;
+}
+
+.garis-kop{
+    display:block;
+    border-top:4px solid #000;
+    border-bottom:1px solid #000;
+    height:4px;
+    margin:8px 0 22px;
+}
+
+.ttd-section{
+    display:none;
+}
+
+@media print{
+    .kop-surat{
+        display:flex;
+        align-items:center;
+        gap:18px;
+        margin-bottom:8px;
+    }
+
+    .logo-kop{
+        width:88px;
+        height:auto;
+    }
+
+    .kop-text{
+        flex:1;
+        text-align:center;
+        color:#000;
+    }
+
+    .kop-text h4{
+        margin:0;
+        font-size:20px;
+        font-weight:500;
+    }
+
+    .kop-text h2{
+        margin:6px 0;
+        font-size:30px;
+        font-weight:800;
+        font-family:"Times New Roman", serif;
+    }
+
+    .kop-text p{
+        margin:0;
+        font-size:15px;
+        font-family:"Times New Roman", serif;
+    }
+
+    .garis-kop{
+        display:block;
+        border-top:4px solid #000;
+        border-bottom:1px solid #000;
+        height:4px;
+        margin:8px 0 22px;
+    }
+
+    .report-actions,
+    .btn-print,
+    .filter-box{
+        display:none !important;
+    }
+}
+
+.ttd-section{
+    display:none;
+}
+
+@media print{
+
+    .ttd-section{
+        display:flex !important;
+        justify-content:space-between;
+        margin-top:40px;
+        page-break-inside:avoid;
+    }
+
+    .ttd-kiri,
+    .ttd-kanan{
+        width:40%;
+        text-align:center;
+        font-size:14px;
+        line-height:1.6;
+    }
+
+}
